@@ -1,4 +1,4 @@
-# AgentWeb
+# Agent Web Labs, Inc.
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -64,5 +64,144 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-AgentWeb is a company surfaced via the API Evangelist harvest backlog (source: vc-portfolio; backed by y-combinator) and added to the network as a stub for full-pipeline profiling.
-- https://www.agentweb.us
+Agent Web Labs, Inc. provides reliable web infrastructure that enables AI agents to perform verified actions on real websites, including sites that require authentication, 2FA, or bot protection. Their platform offers a Managed Control Plane (MCP) server and REST APIs that abstract complex web interactions, allowing developers to integrate web‑based tasks into AI workflows without building custom scrapers. Founded in 2026, AgentWeb serves use‑cases such as automated LinkedIn outreach, Amazon purchasing, and other signed‑in web operations, emphasizing security, compliance, and ease of integration.
+
+**Areas:** Web Automation · AI Agent Tools · MCP API · Signed‑in Site Actions · Task Execution · Developer Platform
+
+## Agent Web Labs, Inc. on APIs.io
+
+Everything profiled for Agent Web Labs, Inc. is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/agentweb/](https://apis.io/providers/agentweb/)** — or go straight to one of the APIs or properties below.
+
+### APIs (7)
+
+- [Agent Web Labs, Inc. Agent Traffic API](https://apis.io/apis/agentweb/agentweb-agent-traffic-api/) — Privacy-preserving attribution for agent-originated discovery and conversion events.
+- [Agent Web Labs, Inc. Billing API](https://apis.io/apis/agentweb/agentweb-billing-api/) — Hosted checkout, signed fulfillment, customer billing, credit balances, and execution-credit contracts.
+- [Agent Web Labs, Inc. Discovery API](https://apis.io/apis/agentweb/agentweb-discovery-api/) — Unauthenticated metadata for agents and integration scanners.
+- [Agent Web Labs, Inc. MCP API](https://apis.io/apis/agentweb/agentweb-mcp-api/) — MCP Streamable HTTP transport and public tool metadata.
+- [Agent Web Labs, Inc. Onboarding API](https://apis.io/apis/agentweb/agentweb-onboarding-api/) — Agent-native registration and API key bootstrap.
+- [Agent Web Labs, Inc. Policy API](https://apis.io/apis/agentweb/agentweb-policy-api/) — Policy, sandbox, action catalog, and schema map metadata for agents.
+- [Agent Web Labs, Inc. Runtime API](https://apis.io/apis/agentweb/agentweb-runtime-api/) — Runtime endpoints for reading pages and discovering mapped workflows.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [Agent Web Labs, Inc. Agentic Access](https://apis.io/agentic-access/agentweb/agentweb-agentic-access/)
+
+#### JSON Schema (6)
+
+The data models the API reads and writes.
+
+- [BillingAccount](https://apis.io/schemas/agentweb/agentweb-billing-account/)
+- [BillingAutoTopupState](https://apis.io/schemas/agentweb/agentweb-billing-auto-topup-state/)
+- [BillingPublicCatalog](https://apis.io/schemas/agentweb/agentweb-billing-public-catalog/)
+- [ExecuteResponse](https://apis.io/schemas/agentweb/agentweb-execute-response/)
+- [SiteDirectoryPage](https://apis.io/schemas/agentweb/agentweb-site-directory-page/)
+- [UsageResponse](https://apis.io/schemas/agentweb/agentweb-usage-response/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Agentweb Context](https://apis.io/jsonld/agentweb/agentweb-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Agent Web Labs, Inc. API Rules](https://apis.io/rules/agentweb/agentweb-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Agent Web Labs, Inc. Authentication](https://apis.io/security/agentweb/agentweb-authentication/)
+- [Agent Web Labs, Inc. Domain Security](https://apis.io/security/agentweb/agentweb-domain-security/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Agent Web Labs, Inc. Plans Pricing](https://apis.io/plans/agentweb/agentweb-plans-pricing/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://www.agentweb.us)
+- [Documentation](https://docs.agentweb.us/)
+- [Getting started](https://www.agentweb.us/for/)
+- [API reference](https://www.agentweb.us/api-reference)
+- [Pricing](https://www.agentweb.us/pricing)
+- [Sign up](https://www.agentweb.us/signup)
+- [Blog](https://www.agentweb.us/blog/)
+- [Security](https://www.agentweb.us/security)
+- [Terms of service](https://www.agentweb.us/terms)
+- [Privacy policy](https://www.agentweb.us/privacy)
+- [GitHub](https://github.com/AgentWeb-Labs)
+- [Status](https://www.agentweb.us/status)
+
+## API Evangelist rating
+
+**Kin Score 59.8** — strong · rubric 0.32.0 · scored 2026-12-07
+
+| Facet | Score |
+|---|---|
+| Discoverability | 83.9 |
+| Contract quality | 71.0 |
+| Contract governance | 79.1 |
+| Operational transparency | 28.6 |
+| Developer ergonomics | 58.8 |
+| Access clarity | 36.2 |
+
+**Agent readiness 72.6** — agent-native
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | — |
+| Auth Clarity | served (partial credit) |
+| Idempotency | verified |
+| Error Semantics | verified |
+| OpenAPI Examples | verified |
+| Rate Limit Signal | verified |
+| Event Surface Described | — |
+| Agent Skills | unknown |
+| Well Known Catalog | yes |
+| Consent Identity | deployed |
+| Agent Card | conformant |
+| Dry Run Mode | — |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | verified |
+| Dynamic Client Registration | yes |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | mostly (partial credit) |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | yes |
+| Unattended Agent Grants | na |
+| Oss Agent Tooling | na |
+
+**Regulatory alignment 24.5** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/agentweb/](https://apis.io/providers/agentweb/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Agent Web Labs, Inc.: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/agentweb/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
